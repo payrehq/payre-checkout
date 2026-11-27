@@ -4,3 +4,9 @@ dist
 *.log
 .env
 .env.local
+
+# Security & Attached Assets Policy
+.env*
+!.env.example
+attached_assets/
+attached-assets/
